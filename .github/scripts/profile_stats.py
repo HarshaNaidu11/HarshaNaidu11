@@ -84,11 +84,11 @@ def render_card(activity):
                (f"{current}d", "Current streak"), (f"{longest}d", "Longest streak")]
     parts = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="254" viewBox="0 0 800 254">',
-        f'<title>GitHub activity over the past year: {total:,} contributions</title>',
+        f'<title>GitHub activity over the past year: {total:,} public contributions</title>',
         '<rect x="1" y="1" width="798" height="252" rx="14" fill="#101c31" stroke="#345784" stroke-width="2"/>',
         '<rect x="23" y="20" width="4" height="16" rx="2" fill="#60a5fa"/>',
         '<g font-family="Segoe UI, system-ui, sans-serif">',
-        '<text x="37" y="32" font-size="13" font-weight="600" fill="#93c5fd">CONTRIBUTION TRACKER</text>',
+        '<text x="37" y="32" font-size="13" font-weight="600" fill="#93c5fd">PUBLIC CONTRIBUTION TRACKER</text>',
         '<text x="775" y="32" font-size="11" text-anchor="end" fill="#b4c5df">Rolling 12 months</text>',
     ]
     for index, (number, label) in enumerate(metrics):
@@ -114,7 +114,7 @@ def render_card(activity):
                 last_label = col
     for label, row in (("Mon", 1), ("Wed", 3), ("Fri", 5)):
         parts.append(f'<text x="17" y="{start_y+row*12+8}" font-size="9" fill="#b4c5df">{label}</text>')
-    parts.append('<text x="24" y="238" font-size="11" fill="#b4c5df">Daily activity · GitHub contribution calendar</text>')
+    parts.append('<text x="24" y="238" font-size="11" fill="#b4c5df">Public activity · GitHub contribution calendar</text>')
     parts.append('<text x="646" y="238" font-size="10" fill="#b4c5df">Less</text>')
     for i, color in enumerate(COLORS.values()):
         parts.append(f'<rect x="{674+i*13}" y="229" width="10" height="10" rx="2" fill="{color}"/>')
@@ -134,7 +134,7 @@ def update_profile(activity):
     total = activity["contributionCalendar"]["totalContributions"]
     if "totalCommitContributions" in activity:
         detail = (
-            f'<p align="center"><sub>{activity["totalCommitContributions"]:,} commits · '
+            f'<p align="center"><sub>Public activity · {activity["totalCommitContributions"]:,} commits · '
             f'{activity["totalPullRequestContributions"]:,} PRs opened · '
             f'{activity["totalIssueContributions"]:,} issues · '
             f'{activity["totalPullRequestReviewContributions"]:,} reviews</sub></p>\n'
@@ -143,7 +143,7 @@ def update_profile(activity):
         detail = '<p align="center"><sub>Activity snapshot · 20 Dec 2026</sub></p>\n'
     replacement = (
         f'{START}\n<p align="center"><a href="https://github.com/HarshaNaidu11">'
-        f'<img width="100%" src="./assets/github-activity.svg" alt="{total:,} contributions, '
+        f'<img width="100%" src="./assets/github-activity.svg" alt="{total:,} public contributions, '
         f'{active} active days, {current}-day current streak, {longest}-day longest streak" /></a></p>\n'
         + detail + END
     )

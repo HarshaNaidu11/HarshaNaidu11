@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="254" viewBox="0 0 800 254">
-<title>GitHub activity over the past year: 352 contributions</title>
+<title>GitHub activity over the past year: 352 public contributions</title>
 <rect x="1" y="1" width="798" height="252" rx="14" fill="#101c31" stroke="#345784" stroke-width="2"/>
 <rect x="23" y="20" width="4" height="16" rx="2" fill="#60a5fa"/>
 <g font-family="Segoe UI, system-ui, sans-serif">
-<text x="37" y="32" font-size="13" font-weight="600" fill="#93c5fd">CONTRIBUTION TRACKER</text>
+<text x="37" y="32" font-size="13" font-weight="600" fill="#93c5fd">PUBLIC CONTRIBUTION TRACKER</text>
 <text x="775" y="32" font-size="11" text-anchor="end" fill="#b4c5df">Rolling 12 months</text>
 <rect x="24" y="45" width="176" height="65" rx="8" fill="#172a48"/>
 <text x="37" y="77" font-size="24" font-weight="700" fill="#f3f7ff">352</text>
@@ -397,7 +397,7 @@
 <text x="17" y="156" font-size="9" fill="#b4c5df">Mon</text>
 <text x="17" y="180" font-size="9" fill="#b4c5df">Wed</text>
 <text x="17" y="204" font-size="9" fill="#b4c5df">Fri</text>
-<text x="24" y="238" font-size="11" fill="#b4c5df">Daily activity · GitHub contribution calendar</text>
+<text x="24" y="238" font-size="11" fill="#b4c5df">Public activity · GitHub contribution calendar</text>
 <text x="646" y="238" font-size="10" fill="#b4c5df">Less</text>
 <rect x="674" y="229" width="10" height="10" rx="2" fill="#202d43"/>
 <rect x="687" y="229" width="10" height="10" rx="2" fill="#1e40af"/>
