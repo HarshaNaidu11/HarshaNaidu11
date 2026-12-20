@@ -110,8 +110,8 @@
 <a href="https://github.com/search?q=author%3AHarshaNaidu11+is%3Apr+is%3Amerged&amp;type=pullrequests"><img height="25" alt="Merged pull requests" src="https://img.shields.io/github/issues-search?query=author%3AHarshaNaidu11%20is%3Apr%20is%3Amerged&amp;label=Merged%20PRs&amp;style=flat-square&amp;labelColor=162948&amp;color=2563EB" /></a>
 </p>
 <!-- ACTIVITY:START -->
-<p align="center"><a href="https://github.com/HarshaNaidu11"><img width="100%" src="./assets/github-activity.svg" alt="352 public contributions, 54 active days, 1-day current streak, 11-day longest streak" /></a></p>
-<p align="center"><sub>Public activity · 171 commits · 75 PRs opened · 76 issues · 0 reviews</sub></p>
+<p align="center"><a href="https://github.com/HarshaNaidu11"><img width="100%" src="./assets/github-activity.svg" alt="353 public contributions, 54 active days, 1-day current streak, 11-day longest streak" /></a></p>
+<p align="center"><sub>Public activity · 172 commits · 75 PRs opened · 76 issues · 0 reviews</sub></p>
 <!-- ACTIVITY:END -->
 <p align="center"><a href="https://github.com/HarshaNaidu11">Contribution history</a> · <a href="https://github.com/search?q=author%3AHarshaNaidu11+is%3Apr&amp;type=pullrequests">Pull requests</a></p>
 
