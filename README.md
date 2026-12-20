@@ -137,7 +137,16 @@
 <p align="center"><a href="https://github.com/HarshaNaidu11">Contribution history</a> · <a href="https://github.com/search?q=author%3AHarshaNaidu11+is%3Apr&amp;type=pullrequests">Pull requests</a></p>
 
 <h2>Achievements &amp; open source</h2>
-<p><b>Competitive programming</b> · 350+ LeetCode problems solved · Top 16% global rank.</p>
+<h3>Competitive programming</h3>
+<p align="center">
+  <a href="https://leetcode.com/u/3459__/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/3459__?theme=dark&amp;font=Ubuntu&amp;ext=heatmap" />
+      <img width="560" alt="Live LeetCode problem-solving statistics and activity heatmap for 3459__" src="https://leetcard.jacoblin.cool/3459__?theme=light&amp;font=Ubuntu&amp;ext=heatmap" />
+    </picture>
+  </a>
+</p>
+<p align="center"><a href="https://leetcode.com/u/3459__/">View my LeetCode profile</a></p>
 <h3>GirlScript Summer of Code 2026</h3>
 <p><b>Elite Contributor</b> · 30+ merged pull requests · 12 earned badges</p>
 <table width="100%" align="center">
