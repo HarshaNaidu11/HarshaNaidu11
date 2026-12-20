@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="110" viewBox="0 0 800 110">
-    <rect x="1" y="1" width="798" height="108" rx="12" fill="#101c31" stroke="#345784" stroke-width="2"/>
-    <path d="M266 21V89M533 21V89" stroke="#345784"/>
-    <g text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif">
-      <g font-size="33" font-weight="700" fill="#f3f7ff"><text x="133" y="49">350+</text><text x="400" y="49">Top 16%</text><text x="666" y="49">30+</text></g>
-      <g font-size="15" font-weight="600" fill="#93c5fd"><text x="133" y="76">LeetCode solved</text><text x="400" y="76">Global rank</text><text x="666" y="76">GSSoC merged PRs</text></g>
-    </g></svg>
