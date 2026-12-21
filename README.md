@@ -160,7 +160,13 @@
 </p>
 <h3 align="center">Contribution calendar</h3>
 <!-- CONTRIBUTION:START -->
-<p align="center"><a href="https://github.com/HarshaNaidu11"><img src="https://ghchart.rshah.org/8b5cf6/HarshaNaidu11" width="680" alt="Live public contribution heatmap for the last year" /></a></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution-animation-dark.svg" />
+    <img width="720" alt="Animated GitHub contribution calendar" src="./assets/contribution-animation-light.svg" />
+  </picture>
+</p>
+<p align="center"><sub>Animation generated from your public GitHub calendar and refreshed every six hours.</sub></p>
 <!-- CONTRIBUTION:END -->
 <p align="center"><sub>GitHub contribution statistics · streaks use the activity visible on your profile.</sub></p>
 <p align="center"><a href="https://github.com/HarshaNaidu11#js-contribution-activity-description">Open GitHub contribution history</a> · <a href="https://github.com/search?q=author%3AHarshaNaidu11+is%3Apr&amp;type=pullrequests">Pull requests</a></p>
