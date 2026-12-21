@@ -154,8 +154,8 @@
 </p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=HarshaNaidu11&amp;background=101722&amp;border=334155&amp;stroke=334155&amp;ring=c084fc&amp;fire=fb923c&amp;currStreakNum=f1f5f9&amp;sideNums=f1f5f9&amp;currStreakLabel=2dd4bf&amp;sideLabels=cbd5e1&amp;dates=94a3b8&amp;border_radius=8" />
-    <img width="680" alt="Live GitHub contribution streak" src="https://streak-stats.demolab.com?user=HarshaNaidu11&amp;background=f8fafc&amp;border=e2e8f0&amp;stroke=e2e8f0&amp;ring=7c3aed&amp;fire=ea580c&amp;currStreakNum=1e293b&amp;sideNums=1e293b&amp;currStreakLabel=0f766e&amp;sideLabels=334155&amp;dates=64748b&amp;border_radius=8" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=HarshaNaidu11&amp;background=101722&amp;border=334155&amp;stroke=334155&amp;ring=c084fc&amp;fire=fb923c&amp;currStreakNum=f1f5f9&amp;sideNums=f1f5f9&amp;currStreakLabel=2dd4bf&amp;sideLabels=cbd5e1&amp;dates=94a3b8&amp;border_radius=9" />
+    <img width="680" alt="Live GitHub contribution streak" src="https://streak-stats.demolab.com?user=HarshaNaidu11&amp;background=f8fafc&amp;border=e2e8f0&amp;stroke=e2e8f0&amp;ring=7c3aed&amp;fire=ea580c&amp;currStreakNum=1e293b&amp;sideNums=1e293b&amp;currStreakLabel=0f766e&amp;sideLabels=334155&amp;dates=64748b&amp;border_radius=9" />
   </picture>
 </p>
 <h3 align="center">Contribution calendar</h3>
