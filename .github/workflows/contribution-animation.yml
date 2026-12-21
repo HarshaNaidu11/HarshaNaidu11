@@ -1,0 +1,77 @@
+name: Refresh contribution animation
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/contribution-animation.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-animation
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate animation from GitHub activity
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ github.token }}
+          outputs: |
+            assets/contribution-animation-light.svg?palette=github-light&color_snake=#7c3aed&color_dots=#ebedf0,#d8b4fe,#a78bfa,#7c3aed,#4c1d95
+            assets/contribution-animation-dark.svg?palette=github-dark&color_snake=#f5b97b&color_dots=#161b22,#134e4a,#0f766e,#2dd4bf,#86efac
+      - name: Enable animation after verifying both assets
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from xml.etree import ElementTree
+
+          paths = [
+              Path("assets/contribution-animation-light.svg"),
+              Path("assets/contribution-animation-dark.svg"),
+          ]
+          for path in paths:
+              ElementTree.parse(path)
+              if "@keyframes" not in path.read_text(encoding="utf-8"):
+                  raise RuntimeError(f"{path} does not contain an animation")
+
+          readme = Path("README.md")
+          text = readme.read_text(encoding="utf-8")
+          start = "<!-- CONTRIBUTION:START -->"
+          end = "<!-- CONTRIBUTION:END -->"
+          if text.count(start) != 1 or text.count(end) != 1:
+              raise RuntimeError("Contribution markers are missing or duplicated")
+          before, rest = text.split(start)
+          _, after = rest.split(end)
+          block = '''
+          <p align="center">
+            <picture>
+              <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution-animation-dark.svg" />
+              <img width="720" alt="Animated GitHub contribution calendar" src="./assets/contribution-animation-light.svg" />
+            </picture>
+          </p>
+          <p align="center"><sub>Animation generated from your public GitHub calendar and refreshed every six hours.</sub></p>
+          '''
+          readme.write_text(before + start + block + end + after, encoding="utf-8")
+          PY
+      - name: Publish the refreshed animation
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md assets/contribution-animation-light.svg assets/contribution-animation-dark.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m 'Refresh animated contribution calendar'
+          git pull --rebase
+          git push

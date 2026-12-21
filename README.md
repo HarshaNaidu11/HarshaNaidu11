@@ -23,25 +23,52 @@
 </ul>
 
 <h2>Featured projects</h2>
-<p>Five recent projects demonstrating production AI, distributed backends, real-time synchronization and full-stack engineering.</p>
 
-<h3>Reviewbot · AI-powered pull request review system</h3>
-<p>Asynchronous GitHub App reviews that combine Python static analysis, repository-level RAG and LLM findings, with validated inline comments and review feedback.</p>
-<p><b>Engineering results</b> · 16 integration tests passed; 100% recall on six seeded security defects.<br/><sub>Python · FastAPI · Celery · Redis · PostgreSQL · pgvector · Gemini · <a href="https://github.com/HarshaNaidu11/github-pr-review-bot">Repository</a></sub></p>
-<h3>Atlas · Production RAG service</h3>
-<p>Multi-tenant document Q&amp;A with hybrid retrieval, reranking, semantic caching, citation validation, evaluation and operational monitoring.</p>
-<p><b>Engineering results</b> · 11 retrieval and generation methodology experiments; 8-question live benchmark.<br/><sub>Python · FastAPI · PostgreSQL · pgvector · Redis · Gemini · Prometheus · <a href="https://github.com/HarshaNaidu11/production-rag-service">Repository</a></sub></p>
-<h3>Relay · Distributed job queue &amp; scheduler</h3>
-<p>Durable PostgreSQL-backed queues, concurrent Go workers, priorities, retries, dead-letter replay, lease fencing and automatic crash recovery.</p>
-<p><b>Engineering results</b> · 2,700/2,700 benchmark jobs completed; zero duplicate claims; 281.87 jobs/s with four workers.<br/><sub>Go · PostgreSQL · REST APIs · Docker · Prometheus · Grafana · <a href="https://github.com/HarshaNaidu11/distributed-job-queue">Repository</a></sub></p>
-<h3>Folio · Real-time collaborative editor</h3>
-<p>Collaborative Markdown workspace with CRDT synchronization, WebSockets, live presence, offline recovery and document-level authorization.</p>
-<p><b>Engineering results</b> · 100% convergence across 1,020 edits in the final benchmark.<br/><sub>TypeScript · Next.js · Yjs · WebSockets · PostgreSQL · Redis · <a href="https://github.com/HarshaNaidu11/collaborative-editor">Repository</a></sub></p>
-<h3>Kolahalam · Concurrent event ticketing platform</h3>
-<p>Reserved-seat booking with timed holds, transaction-safe concurrent reservations, sandbox payments, refunds and QR-ticket verification.</p>
-<p><b>Engineering results</b> · Concurrent booking, payment and refund flows tested.<br/><sub>TypeScript · Next.js · NestJS · PostgreSQL · Stripe · Docker · <a href="https://github.com/HarshaNaidu11/kolahalam">Repository</a></sub></p>
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/HarshaNaidu11/github-pr-review-bot">Reviewbot</a></h3>
+      <p><b>AI-powered pull request reviewer</b></p>
+      <p>GitHub webhooks, static analysis, repository-level RAG and validated inline LLM review comments.</p>
+      <p><b>16/16 integration tests passed</b><br/>100% recall on six seeded security defects.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>Celery</code> <code>Redis</code> <code>pgvector</code> <code>Gemini</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/HarshaNaidu11/production-rag-service">Atlas</a></h3>
+      <p><b>Production RAG service</b></p>
+      <p>Multi-tenant document Q&amp;A, hybrid retrieval, reranking, semantic caching, citations and evaluation.</p>
+      <p><b>11 methodology experiments</b><br/>Eight-question live evaluation benchmark.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>pgvector</code> <code>Redis</code> <code>Gemini</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/HarshaNaidu11/distributed-job-queue">Relay</a></h3>
+      <p><b>Distributed job queue and scheduler</b></p>
+      <p>Concurrent Go workers, durable queues, priorities, automatic retries, lease fencing and crash recovery.</p>
+      <p><b>2,700/2,700 benchmark jobs completed</b><br/>Zero duplicate claims · 281.87 jobs/sec with four workers.</p>
+      <p><code>Go</code> <code>PostgreSQL</code> <code>Docker</code> <code>Prometheus</code> <code>Grafana</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/HarshaNaidu11/collaborative-editor">Folio</a></h3>
+      <p><b>Real-time collaborative editor</b></p>
+      <p>Concurrent Markdown editing, CRDT synchronization, WebSockets, live presence and offline recovery.</p>
+      <p><b>100% convergence across 1,020 edits</b><br/>Cross-replica synchronization verified.</p>
+      <p><code>TypeScript</code> <code>Next.js</code> <code>Yjs</code> <code>WebSockets</code> <code>Redis</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/HarshaNaidu11/kolahalam">Kolahalam</a></h3>
+      <p><b>Concurrent event ticketing platform</b></p>
+      <p>Reserved-seat booking, timed holds, concurrency-safe reservations, sandbox payments, refunds and QR verification.</p>
+      <p><b>Concurrent booking, payment and refund flows tested.</b></p>
+      <p><code>TypeScript</code> <code>Next.js</code> <code>NestJS</code> <code>PostgreSQL</code> <code>Stripe</code> <code>Docker</code></p>
+    </td>
+  </tr>
+</table>
 
-<p><sub>Selected source repositories are private; project summaries and measured results are shown here.</sub></p>
+<p><sub>Selected repositories require access. Project summaries and verified engineering results are displayed above.</sub></p>
 
 <h2>Technical skills</h2>
 
@@ -132,17 +159,19 @@
   </picture>
 </p>
 <h3 align="center">Contribution calendar</h3>
+<!-- CONTRIBUTION:START -->
 <p align="center"><a href="https://github.com/HarshaNaidu11"><img src="https://ghchart.rshah.org/8b5cf6/HarshaNaidu11" width="680" alt="Live public contribution heatmap for the last year" /></a></p>
-<p align="center"><sub>Live public GitHub metrics · streak totals cover lifetime contributions · calendar covers the past year.</sub></p>
-<p align="center"><a href="https://github.com/HarshaNaidu11">Contribution history</a> · <a href="https://github.com/search?q=author%3AHarshaNaidu11+is%3Apr&amp;type=pullrequests">Pull requests</a></p>
+<!-- CONTRIBUTION:END -->
+<p align="center"><sub>GitHub contribution statistics · streaks use the activity visible on your profile.</sub></p>
+<p align="center"><a href="https://github.com/HarshaNaidu11#js-contribution-activity-description">Open GitHub contribution history</a> · <a href="https://github.com/search?q=author%3AHarshaNaidu11+is%3Apr&amp;type=pullrequests">Pull requests</a></p>
 
 <h2>Achievements &amp; open source</h2>
 <h3>Competitive programming</h3>
 <p align="center">
   <a href="https://leetcode.com/u/3459__/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/3459__?theme=dark&amp;font=Ubuntu&amp;ext=heatmap" />
-      <img width="560" alt="Live LeetCode problem-solving statistics and activity heatmap for 3459__" src="https://leetcard.jacoblin.cool/3459__?theme=light&amp;font=Ubuntu&amp;ext=heatmap" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/3459__?theme=dark&amp;font=Ubuntu" />
+      <img width="560" alt="Live LeetCode achievements and problems solved for 3459__" src="https://leetcard.jacoblin.cool/3459__?theme=light&amp;font=Ubuntu" />
     </picture>
   </a>
 </p>
@@ -171,7 +200,3 @@
     <td width="33%" align="center" valign="top"><img src="https://github.com/user-attachments/assets/6bb16685-45f9-46a3-9f50-566ef323da2a" alt="First Step badge" width="88" height="88" /><br/><sub><b>First Step</b></sub></td>
   </tr>
 </table>
-
-<h2>Let's connect</h2>
-<p>Interested in AI engineering, scalable backend systems, research and open-source collaboration.</p>
-<p><a href="https://www.linkedin.com/in/n-harsha-vardhan-raj-7266432a4/">LinkedIn</a> · <a href="mailto:harshavardhannaidu1111@gmail.com">Email</a> · <a href="https://github.com/HarshaNaidu11">GitHub</a></p>
