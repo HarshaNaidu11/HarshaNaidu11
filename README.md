@@ -30,27 +30,27 @@
       <h3><a href="https://github.com/HarshaNaidu11/github-pr-review-bot">Reviewbot</a></h3>
       <p><b>AI-powered pull request reviewer</b></p>
       <p>GitHub webhooks, static analysis, repository-level RAG and validated inline LLM review comments.</p>
-      <p><b>16/16 integration tests passed</b><br/>100% recall on six seeded security defects.</p>
+      <p><b>16 integration and API-contract tests</b><br/>100% recall on six seeded security defects (synthetic set).</p>
       <p><code>Python</code> <code>FastAPI</code> <code>Celery</code> <code>Redis</code> <code>pgvector</code> <code>Gemini</code></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/HarshaNaidu11/production-rag-service">Atlas</a></h3>
       <p><b>Production RAG service</b></p>
       <p>Multi-tenant document Q&amp;A, hybrid retrieval, reranking, semantic caching, citations and evaluation.</p>
-      <p><b>11 methodology experiments</b><br/>Eight-question live evaluation benchmark.</p>
+      <p><b>11 pipeline configurations compared</b><br/>Live benchmark: eight labelled questions on synthetic documents.</p>
       <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>pgvector</code> <code>Redis</code> <code>Gemini</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/HarshaNaidu11/distributed-job-queue">Relay</a></h3>
+      <h3>Relay <sub>(private repository)</sub></h3>
       <p><b>Distributed job queue and scheduler</b></p>
       <p>Concurrent Go workers, durable queues, priorities, automatic retries, lease fencing and crash recovery.</p>
       <p><b>2,700/2,700 benchmark jobs completed</b><br/>Zero duplicate claims · 281.87 jobs/sec with four workers.</p>
       <p><code>Go</code> <code>PostgreSQL</code> <code>Docker</code> <code>Prometheus</code> <code>Grafana</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/HarshaNaidu11/collaborative-editor">Folio</a></h3>
+      <h3>Folio <sub>(private repository)</sub></h3>
       <p><b>Real-time collaborative editor</b></p>
       <p>Concurrent Markdown editing, CRDT synchronization, WebSockets, live presence and offline recovery.</p>
       <p><b>100% convergence across 1,020 edits</b><br/>Cross-replica synchronization verified.</p>
@@ -59,7 +59,7 @@
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3><a href="https://github.com/HarshaNaidu11/kolahalam">Kolahalam</a></h3>
+      <h3>Kolahalam <sub>(private repository)</sub></h3>
       <p><b>Concurrent event ticketing platform</b></p>
       <p>Reserved-seat booking, timed holds, concurrency-safe reservations, sandbox payments, refunds and QR verification.</p>
       <p><b>Concurrent booking, payment and refund flows tested.</b></p>
@@ -68,7 +68,7 @@
   </tr>
 </table>
 
-<p><sub>Selected repositories require access. Project summaries and verified engineering results are displayed above.</sub></p>
+<p><sub>Private repositories are available on request. Results shown are from project benchmarks and tests.</sub></p>
 
 <h2>Technical skills</h2>
 
@@ -168,7 +168,6 @@
 </p>
 <p align="center"><sub>Animation generated from your public GitHub calendar and refreshed every six hours.</sub></p>
 <!-- CONTRIBUTION:END -->
-<p align="center"><sub>GitHub contribution statistics · streaks use the activity visible on your profile.</sub></p>
 <p align="center"><a href="https://github.com/HarshaNaidu11#js-contribution-activity-description">Open GitHub contribution history</a> · <a href="https://github.com/search?q=author%3AHarshaNaidu11+is%3Apr&amp;type=pullrequests">Pull requests</a></p>
 
 <h2>Achievements &amp; open source</h2>
@@ -181,7 +180,6 @@
     </picture>
   </a>
 </p>
-<p align="center"><a href="https://leetcode.com/u/3459__/">View my LeetCode profile</a></p>
 <h3>GirlScript Summer of Code 2026</h3>
 <p><b>Elite Contributor</b> · 30+ merged pull requests · 12 earned badges</p>
 <table width="100%" align="center">
